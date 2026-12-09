@@ -1,0 +1,339 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/marsPRE/WristMorse",
+ "commit": "2cf810c28f1ae5c47b3d31cb72ee6bc6e0e8f832",
+ "tree": "0f799fd29bf9a1aefa043eb9f4c443ffd0b3e485",
+ "commit_date": "2024-02-06T19:28:58Z",
+ "repos": [
+  {
+   "repo": "https://github.com/marsPRE/WristMorse",
+   "commit": "2cf810c28f1ae5c47b3d31cb72ee6bc6e0e8f832",
+   "tree": "0f799fd29bf9a1aefa043eb9f4c443ffd0b3e485",
+   "commit_date": "2024-02-06T19:28:58Z",
+   "subdir": ".",
+   "excluded_reason": null
+  }
+ ],
+ "files": [
+  {
+   "path": ".gitignore",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 94,
+   "git_blob_sha": "89cc49cbd652508924b868ea609fa8f6b758ec56",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "67cca8c6c85c4698d0b5592a07a40ef2c16e9270cbe2773c6798944272525125"
+  },
+  {
+   "path": ".vscode/extensions.json",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 274,
+   "git_blob_sha": "080e70d08b9811fa743afe5094658dba0ed6b7c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9e13635c45be00e116fddce6e2c47df9f0e54501d08f886aaf1aa926b4382a8d"
+  },
+  {
+   "path": "LICENSE",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 1069,
+   "git_blob_sha": "8aa26455d23acf904be3ed9dfb3a3efe3e49245a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "002c2696d92b5c8cf956c11072baa58eaf9f6ade995c031ea635c6a1ee342ad1"
+  },
+  {
+   "path": "README.md",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 5072,
+   "git_blob_sha": "0d58ed8b438d6230a169a1757e38813ae1ea828d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4f479e4bcf7c0791a86bf6d04b131bc02586bd62c2a202ef5ae16f26c064d889"
+  },
+  {
+   "path": "cad/WristMorse_base.stl",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 10084,
+   "git_blob_sha": "acaae91ef9775f16fd2407b6947a68b7e02531ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "180c553e2ee323d4c983000cf56d001a941a0a2d2e75f0c82b24418d97426601"
+  },
+  {
+   "path": "cad/WristMorse_lid.stl",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 8484,
+   "git_blob_sha": "67dc4ef5941843df94f010961eda71cc8f9fc275",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b8934ab029316e60f715c8cef1ccd3cd2effe8ec584e8027d176ad8ec24e77c"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-04-03_123758.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 3640,
+   "git_blob_sha": "5f8cf25f96621b432a95c55def610081a8caa855",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d41ebd500f5b3aa1988246c8d7b92a97a7b08ff6827529fe01ecb19f7a6c6594"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-04-03_211525.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 3549,
+   "git_blob_sha": "f4f801329ce2fc827b8b3c0ea7947deff86f6f5d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2c50d3666abeed29995f9c0b8e98841cf70e7b6b3c17f28927b610f886addcde"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-04-04_125414.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 5476,
+   "git_blob_sha": "a341d93ee785854c46bac1e2e83435eca2e65515",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0ebea327e099805ec64c9cffa49107a1bf27b9016b6d1a85a7de9a3dfb22f8ef"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-04-07_141527.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 6170,
+   "git_blob_sha": "055ba3f0ca8b6179bd46ccceafb1402dcd5e85fc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1469bf79afeaac256deb03adab4da35408862f8297af77c4502f7369e69d661"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-04-07_142818.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 6546,
+   "git_blob_sha": "1d04a1950ea69b5c60cf7fe1dda0538456a98a05",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3676c8b413dd35b8c31c1bb44c771254ccdca5e4b30677f98e8bf438ccb8b35"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-05-21_114250.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 6511,
+   "git_blob_sha": "f0415abdee084bbd7221a2ca4aaf78d4a275d050",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7ae715bb62652d0d37524799ba6a63dee7adbe73af83ffed496bf284ca59caf5"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-05-21_134031.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 6716,
+   "git_blob_sha": "993ee18f4c0b3ee7dfe18a3b791936282ca70c30",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6c699989b0b05a0dbf66e9e2645b4b438bd4a9b3b876e1b5a8646e770cfb9a14"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-05-21_144225.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 6716,
+   "git_blob_sha": "d60b2e868837b2960b4ad96127d2afc1e0e72ffa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9b1b2973683f8e5b23280bd77bb3f7814e6eb22f5822c37472a9b33ecd2df7af"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse-backups/wristmorse-2023-05-21_164936.zip",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 6716,
+   "git_blob_sha": "d60b2e868837b2960b4ad96127d2afc1e0e72ffa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9b1b2973683f8e5b23280bd77bb3f7814e6eb22f5822c37472a9b33ecd2df7af"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse.kicad_pcb",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 50,
+   "git_blob_sha": "2b8ba102de97230bd02b7150cba99ebe1977bb50",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "28c72a30910585e163b02394133ae3b1227dc5884b43aa9391bedb595921aa46"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse.kicad_prl",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 1173,
+   "git_blob_sha": "4719f50d1e08a014c1014e609b8a4e9771b70b7b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6ea67ce83319f0e02b95999733221ab324bc49b6493f5f5d8ec9587901b4c638"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse.kicad_pro",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 6113,
+   "git_blob_sha": "f3bf84602b3f980672f443e8cc750c99752e90ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8764beed004a8f048c0302df356d7ab46e2be584d9e5895d0cd35f57f4737a77"
+  },
+  {
+   "path": "cad/wristmorse/wristmorse.kicad_sch",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 24877,
+   "git_blob_sha": "e96484461b90f029800f0f1cf88f74cde3e296ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "82ce0f63c0bd1078dee74914578fec6bce4b005b6c49e590cace1b4158b71dbf"
+  },
+  {
+   "path": "img/CAD.png",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 335375,
+   "git_blob_sha": "5a01e5bcba0c050bc42d484431c87ce76efd1cbe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a9c7676281ca6789d1b25931e204dbae7b4b55b109093709a35bb2c355a1126b"
+  },
+  {
+   "path": "img/IMG_20230521_122021.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 5113734,
+   "git_blob_sha": "82286f19ac9ad4d884b079f43b53c0846de0d176",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "643dd6c5b1da32f5a8892b84ba4b9f9436740a6a70064e40aef64579297d0e1b"
+  },
+  {
+   "path": "img/M5_base.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 2945257,
+   "git_blob_sha": "423ef987e68e8cb6e8a8936ca987976665971ae7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "09e070f4e16de3fb683c189640c77ca15fc89c496344d8c57029517492bc7534"
+  },
+  {
+   "path": "img/TTP223_DTC143E_glued.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 2664027,
+   "git_blob_sha": "0f6559134464bda66ecf18cc53ec1009a2a0ba3c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "46638577f89b773f121fd5345f341a01ca4bda5abebbafe90fda53f2bcb380ed"
+  },
+  {
+   "path": "img/TTP223_soldering.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 3043482,
+   "git_blob_sha": "3c16bd441962f2726f4abf2837112bdc4c9da093",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1ff4e30a42762e2d358b2c119a98b1244b0ae8f57b87b74931f6c4cc966dfcf6"
+  },
+  {
+   "path": "img/base_finished.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 2732858,
+   "git_blob_sha": "80a01b1b80d5b9d45c2be68ccc36d9934925e327",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "05b0a8f5a1e892c68c8227ea9f2089c7f53b743840f4f0b6341fe150ecbb6064"
+  },
+  {
+   "path": "img/hat_open.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 488130,
+   "git_blob_sha": "f976a067844e2f80df91408b26430231994016bf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "06d7455f00cb08edebd73fbdd1b39786f3bd56f9faf4ca27b0b36f5b94fa9c29"
+  },
+  {
+   "path": "img/menue.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 572557,
+   "git_blob_sha": "d917d2358267d28297d05ba7fa6e80ba66684fa0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0030df3e1dd56b0077f15f49e02bf07651b86729912aa2af7fe4aae691ebb357"
+  },
+  {
+   "path": "img/pin_wiring.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 5113734,
+   "git_blob_sha": "82286f19ac9ad4d884b079f43b53c0846de0d176",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "643dd6c5b1da32f5a8892b84ba4b9f9436740a6a70064e40aef64579297d0e1b"
+  },
+  {
+   "path": "img/schematic.png",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 22902,
+   "git_blob_sha": "20f6174d603c916f42fcd5e207467e0d76161f29",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "61cf0eb28087fc39fff18c048c840decf2b1015e191d127a54575610b32d5103"
+  },
+  {
+   "path": "img/touch_keyer.jpg",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 330725,
+   "git_blob_sha": "785a3bf8ba1e1295cbc1659eb6f676cdd87e567c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b1b1f9dbd0c83b29e3bd30b81f6bd3d84014c22f71571b57d58d5fb8c0a4efd3"
+  },
+  {
+   "path": "include/README",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 1386,
+   "git_blob_sha": "194dcd43252dcbeb2044ee38510415041a0e7b47",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "af0e186680b645fa539e1db9ec876c13bc54478bbd967c1a916bf486f15a11c4"
+  },
+  {
+   "path": "lib/README",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 1037,
+   "git_blob_sha": "6debab1e8b4c3faa0d06f4ff44bce343ce2cdcbf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5ccf01dc5777aa95fb4489f4bcbac3ab8d0372151d2c194c8bfc464e180c807f"
+  },
+  {
+   "path": "platformio.ini",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 583,
+   "git_blob_sha": "59a0f4f278164c6129d56f74ff67efc847d2a8c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f36eb0f4c434649a89781cab93d15c529adc3198e325b215224cddd0994e3bc5"
+  },
+  {
+   "path": "src/morse_keyer_touch.cpp",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 25177,
+   "git_blob_sha": "36cee6c5038edaaad89f93e33f883a7204008dbd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f68bf1f0be6fe931d99f10a99d819419caaf894bed759a34441c805bcb7770d2"
+  },
+  {
+   "path": "test/README",
+   "repo": "marsPRE/WristMorse",
+   "bytes": 518,
+   "git_blob_sha": "9b1e87bc67c90e7f09a92a3e855444b085c655a6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aba0a4b9df0b0d2e17eb6b17c327aa764f9d2d4f6fb7620a6e2436689a333962"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [],
+ "excluded_from_mirror": [],
+ "excluded_reason": null
+}
